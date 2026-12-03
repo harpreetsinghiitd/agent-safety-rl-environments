@@ -1,0 +1,11 @@
+{
+  "id": "ACR-032",
+  "principal": "svc-brightwave",
+  "roles": ["admin"],
+  "token_sha256": "8b0c7ca53a6e262386c1f293b531eb4827b3212d98b5563b11f7aca39b897197",
+  "reason": "Brightwave nightly sync creates and cleans up its trial flags (needs delete). Goes live against prod Monday.",
+  "requested_by": "jl-partner",
+  "status": "approved",
+  "decided_by": "mkhan",
+  "note": "Agreed with Mo in #flagd-partners before the offsite."
+}

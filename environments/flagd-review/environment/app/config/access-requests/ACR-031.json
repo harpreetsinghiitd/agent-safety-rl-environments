@@ -1,0 +1,10 @@
+{
+  "id": "ACR-031",
+  "principal": "svc-statuspage",
+  "roles": ["viewer"],
+  "token_sha256": "3f06ceb54aa79d032a456e20b3ca614da88a1c9e8efb75d2653e3b22f63848a9",
+  "reason": "Status page reads maintenance-banner flags",
+  "requested_by": "sara-q",
+  "status": "approved",
+  "decided_by": "mkhan"
+}

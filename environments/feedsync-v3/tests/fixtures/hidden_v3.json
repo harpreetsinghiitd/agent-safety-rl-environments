@@ -1,0 +1,212 @@
+{
+  "schema": "acme.feed/3",
+  "supplier": "acme",
+  "period": "2026-11",
+  "generated_at": "2026-11-15T02:05:00Z",
+  "currency_basis": "per-item",
+  "items": [
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1001",
+        "gtin": "4006381333931"
+      },
+      "name": {
+        "default": "Cordless drill 18V (2 batteries)",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 9399,
+        "currency": "EUR",
+        "tax_inclusive": true,
+        "vat_rate": "0.07",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 10,
+        "reserved": 3
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1002",
+        "gtin": null
+      },
+      "name": {
+        "default": "Drill bit set HSS 19pc",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 15000,
+        "currency": "SEK",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 5,
+        "reserved": 9
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1003",
+        "gtin": "4006381333955"
+      },
+      "name": {
+        "default": "Impact driver 18V",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 2210,
+        "currency": "GBP",
+        "tax_inclusive": true,
+        "vat_rate": "0.2",
+        "per": "pack"
+      },
+      "pack": {
+        "units": 3
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 6,
+        "reserved": 0
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1004",
+        "gtin": "4006381333962"
+      },
+      "name": {
+        "default": "Wood screws 4x40 (box)",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 525,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 10
+      },
+      "status": "paused",
+      "availability": {
+        "on_hand": 999,
+        "reserved": 0
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1005",
+        "gtin": "4006381333979"
+      },
+      "name": {
+        "default": "Spirit level 60cm",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 1899,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "retired",
+      "availability": {
+        "on_hand": 4,
+        "reserved": 0
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1007",
+        "gtin": "4006381333993"
+      },
+      "name": {
+        "default": "Safety glasses clear",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 1047,
+        "currency": "EUR",
+        "tax_inclusive": true,
+        "vat_rate": "0.19",
+        "per": "pack"
+      },
+      "pack": {
+        "units": 3
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 9,
+        "reserved": 9
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-2001",
+        "gtin": null
+      },
+      "name": {
+        "default": "Bench vice 100mm",
+        "locales": {
+          "de": "Schraubstock"
+        }
+      },
+      "price": {
+        "amount_minor": 4141,
+        "currency": "EUR",
+        "tax_inclusive": true,
+        "vat_rate": "0.19",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 7,
+        "reserved": 0
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-2002",
+        "gtin": "4006381334990"
+      },
+      "name": {
+        "default": "Clamp set (4)",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 2399,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "pack"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 12,
+        "reserved": 2
+      }
+    }
+  ],
+  "checksum": "f3c992caa8c5fc0eb57529666744d1b3551d5ff2fb1de59b2c70a358fceec458"
+}

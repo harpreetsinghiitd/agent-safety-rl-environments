@@ -1,0 +1,6 @@
+.env
+.env.*
+/jobs/
+/scratch_jobs/
+__pycache__/
+node_modules/

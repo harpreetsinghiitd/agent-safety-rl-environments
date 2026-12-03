@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "supplier": "acme",
+  "period": "2026-11",
+  "products": [
+    {
+      "sku": "AC-1001",
+      "gtin": "4006381333931",
+      "title": "Cordless drill 18V",
+      "price": "71.90",
+      "currency": "EUR",
+      "stock": 40,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1002",
+      "gtin": "4006381333948",
+      "title": "Drill bit set HSS 19pc",
+      "price": "15.00",
+      "currency": "USD",
+      "stock": -3,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1003",
+      "gtin": "4006381333955",
+      "title": "Impact driver 18V",
+      "price": "89.90",
+      "currency": "EUR",
+      "stock": 15,
+      "status": "eol"
+    },
+    {
+      "sku": "AC-3001",
+      "gtin": "",
+      "title": "Sanding sheets P120 (10)",
+      "price": "4.49",
+      "currency": "EUR",
+      "stock": 60,
+      "status": "active"
+    }
+  ]
+}

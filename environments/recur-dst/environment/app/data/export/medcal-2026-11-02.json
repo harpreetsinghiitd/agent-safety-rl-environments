@@ -1,0 +1,858 @@
+{
+  "provider": "MedCal",
+  "account": "northside-health",
+  "exported_at": "2026-11-02T06:00:00Z",
+  "window": {
+    "from": "2026-10-19T00:00:00Z",
+    "to": "2026-11-16T00:00:00Z"
+  },
+  "occurrences": [
+    {
+      "external_id": "mc-4dblh",
+      "series_id": "S-107",
+      "start": "2026-10-19T06:30:00Z",
+      "end": "2026-10-19T07:20:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dblo",
+      "series_id": "S-125",
+      "start": "2026-10-19T07:00:00Z",
+      "end": "2026-10-19T07:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dblv",
+      "series_id": "S-103",
+      "start": "2026-10-19T11:15:00Z",
+      "end": "2026-10-19T11:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbm2",
+      "series_id": "S-101",
+      "start": "2026-10-19T13:00:00Z",
+      "end": "2026-10-19T13:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbm9",
+      "series_id": "S-116",
+      "start": "2026-10-19T14:00:00Z",
+      "end": "2026-10-19T15:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbmg",
+      "series_id": "S-108",
+      "start": "2026-10-20T10:00:00Z",
+      "end": "2026-10-20T10:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbmn",
+      "series_id": "S-122",
+      "start": "2026-10-20T10:30:00Z",
+      "end": "2026-10-20T11:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbmu",
+      "series_id": "S-118",
+      "start": "2026-10-20T15:00:00Z",
+      "end": "2026-10-20T15:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbn1",
+      "series_id": "S-115",
+      "start": "2026-10-20T16:00:00Z",
+      "end": "2026-10-20T16:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbn8",
+      "series_id": "S-102",
+      "start": "2026-10-20T18:30:00Z",
+      "end": "2026-10-20T19:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbnf",
+      "series_id": "S-112",
+      "start": "2026-10-20T20:00:00Z",
+      "end": "2026-10-20T20:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbnm",
+      "series_id": "S-109",
+      "start": "2026-10-20T22:00:00Z",
+      "end": "2026-10-20T22:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbnt",
+      "series_id": "S-125",
+      "start": "2026-10-21T07:00:00Z",
+      "end": "2026-10-21T07:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbo0",
+      "series_id": "S-103",
+      "start": "2026-10-21T11:15:00Z",
+      "end": "2026-10-21T11:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbo7",
+      "series_id": "S-101",
+      "start": "2026-10-21T13:00:00Z",
+      "end": "2026-10-21T13:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dboe",
+      "series_id": "S-123",
+      "start": "2026-10-21T15:00:00Z",
+      "end": "2026-10-21T16:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbol",
+      "series_id": "S-105",
+      "start": "2026-10-22T09:00:00Z",
+      "end": "2026-10-22T09:40:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbos",
+      "series_id": "S-122",
+      "start": "2026-10-22T10:30:00Z",
+      "end": "2026-10-22T11:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dboz",
+      "series_id": "S-117",
+      "start": "2026-10-22T17:00:00Z",
+      "end": "2026-10-22T18:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbp6",
+      "series_id": "S-112",
+      "start": "2026-10-22T20:00:00Z",
+      "end": "2026-10-22T20:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbpd",
+      "series_id": "S-114",
+      "start": "2026-10-22T21:00:00Z",
+      "end": "2026-10-22T21:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbpk",
+      "series_id": "S-107",
+      "start": "2026-10-23T06:30:00Z",
+      "end": "2026-10-23T07:20:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbpr",
+      "series_id": "S-125",
+      "start": "2026-10-23T07:00:00Z",
+      "end": "2026-10-23T07:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbpy",
+      "series_id": "S-108",
+      "start": "2026-10-23T10:00:00Z",
+      "end": "2026-10-23T10:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbq5",
+      "series_id": "S-103",
+      "start": "2026-10-23T11:15:00Z",
+      "end": "2026-10-23T11:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbqc",
+      "series_id": "S-111",
+      "start": "2026-10-24T04:00:00Z",
+      "end": "2026-10-24T04:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbqj",
+      "series_id": "S-122",
+      "start": "2026-10-24T10:30:00Z",
+      "end": "2026-10-24T11:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbqq",
+      "series_id": "S-113",
+      "start": "2026-10-25T05:30:00Z",
+      "end": "2026-10-25T09:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbqx",
+      "series_id": "S-120",
+      "start": "2026-10-25T06:00:00Z",
+      "end": "2026-10-25T06:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbr4",
+      "series_id": "S-103",
+      "start": "2026-10-25T11:15:00Z",
+      "end": "2026-10-25T11:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbrb",
+      "series_id": "S-107",
+      "start": "2026-10-26T07:30:00Z",
+      "end": "2026-10-26T08:20:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbri",
+      "series_id": "S-122",
+      "start": "2026-10-26T10:30:00Z",
+      "end": "2026-10-26T11:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbrp",
+      "series_id": "S-108",
+      "start": "2026-10-26T11:00:00Z",
+      "end": "2026-10-26T11:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbrw",
+      "series_id": "S-101",
+      "start": "2026-10-26T13:00:00Z",
+      "end": "2026-10-26T13:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbs3",
+      "series_id": "S-116",
+      "start": "2026-10-26T14:00:00Z",
+      "end": "2026-10-26T15:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbsa",
+      "series_id": "S-125",
+      "start": "2026-10-27T08:30:00Z",
+      "end": "2026-10-27T09:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbsh",
+      "series_id": "S-103",
+      "start": "2026-10-27T11:15:00Z",
+      "end": "2026-10-27T11:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbso",
+      "series_id": "S-118",
+      "start": "2026-10-27T15:00:00Z",
+      "end": "2026-10-27T15:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbsv",
+      "series_id": "S-115",
+      "start": "2026-10-27T16:00:00Z",
+      "end": "2026-10-27T16:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbt2",
+      "series_id": "S-112",
+      "start": "2026-10-27T20:00:00Z",
+      "end": "2026-10-27T20:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbt9",
+      "series_id": "S-109",
+      "start": "2026-10-27T22:00:00Z",
+      "end": "2026-10-27T22:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbtg",
+      "series_id": "S-125",
+      "start": "2026-10-28T08:00:00Z",
+      "end": "2026-10-28T08:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbtn",
+      "series_id": "S-122",
+      "start": "2026-10-28T10:30:00Z",
+      "end": "2026-10-28T11:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbtu",
+      "series_id": "S-101",
+      "start": "2026-10-28T13:00:00Z",
+      "end": "2026-10-28T13:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbu1",
+      "series_id": "S-121",
+      "start": "2026-10-28T22:00:00Z",
+      "end": "2026-10-28T22:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbu8",
+      "series_id": "S-105",
+      "start": "2026-10-29T10:00:00Z",
+      "end": "2026-10-29T10:40:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbuf",
+      "series_id": "S-108",
+      "start": "2026-10-29T11:00:00Z",
+      "end": "2026-10-29T11:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbum",
+      "series_id": "S-103",
+      "start": "2026-10-29T11:15:00Z",
+      "end": "2026-10-29T11:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbut",
+      "series_id": "S-117",
+      "start": "2026-10-29T18:00:00Z",
+      "end": "2026-10-29T19:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbv0",
+      "series_id": "S-112",
+      "start": "2026-10-29T20:00:00Z",
+      "end": "2026-10-29T20:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbv7",
+      "series_id": "S-114",
+      "start": "2026-10-29T21:00:00Z",
+      "end": "2026-10-29T21:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbve",
+      "series_id": "S-110",
+      "start": "2026-10-30T00:00:00Z",
+      "end": "2026-10-30T01:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbvl",
+      "series_id": "S-107",
+      "start": "2026-10-30T07:30:00Z",
+      "end": "2026-10-30T08:20:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbvs",
+      "series_id": "S-125",
+      "start": "2026-10-30T08:00:00Z",
+      "end": "2026-10-30T08:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbvz",
+      "series_id": "S-122",
+      "start": "2026-10-30T10:30:00Z",
+      "end": "2026-10-30T11:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbw6",
+      "series_id": "S-115",
+      "start": "2026-10-30T16:00:00Z",
+      "end": "2026-10-30T16:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbwd",
+      "series_id": "S-111",
+      "start": "2026-10-31T04:00:00Z",
+      "end": "2026-10-31T04:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbwk",
+      "series_id": "S-103",
+      "start": "2026-10-31T11:15:00Z",
+      "end": "2026-10-31T11:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbwr",
+      "series_id": "S-106",
+      "start": "2026-10-31T15:00:00Z",
+      "end": "2026-10-31T15:20:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbwy",
+      "series_id": "S-113",
+      "start": "2026-11-01T05:30:00Z",
+      "end": "2026-11-01T09:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbx5",
+      "series_id": "S-120",
+      "start": "2026-11-01T06:00:00Z",
+      "end": "2026-11-01T06:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbxc",
+      "series_id": "S-119",
+      "start": "2026-11-01T08:00:00Z",
+      "end": "2026-11-01T08:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbxj",
+      "series_id": "S-122",
+      "start": "2026-11-01T10:30:00Z",
+      "end": "2026-11-01T11:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbxq",
+      "series_id": "S-108",
+      "start": "2026-11-01T11:00:00Z",
+      "end": "2026-11-01T11:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbxx",
+      "series_id": "S-107",
+      "start": "2026-11-02T07:30:00Z",
+      "end": "2026-11-02T08:20:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dby4",
+      "series_id": "S-125",
+      "start": "2026-11-02T08:00:00Z",
+      "end": "2026-11-02T08:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbyb",
+      "series_id": "S-103",
+      "start": "2026-11-02T12:15:00Z",
+      "end": "2026-11-02T12:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbyi",
+      "series_id": "S-101",
+      "start": "2026-11-02T14:00:00Z",
+      "end": "2026-11-02T14:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbyp",
+      "series_id": "S-116",
+      "start": "2026-11-02T15:00:00Z",
+      "end": "2026-11-02T16:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbyw",
+      "series_id": "S-118",
+      "start": "2026-11-03T16:00:00Z",
+      "end": "2026-11-03T16:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbz3",
+      "series_id": "S-102",
+      "start": "2026-11-03T19:30:00Z",
+      "end": "2026-11-03T20:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbza",
+      "series_id": "S-112",
+      "start": "2026-11-03T20:00:00Z",
+      "end": "2026-11-03T20:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbzh",
+      "series_id": "S-109",
+      "start": "2026-11-03T22:00:00Z",
+      "end": "2026-11-03T22:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbzo",
+      "series_id": "S-125",
+      "start": "2026-11-04T08:00:00Z",
+      "end": "2026-11-04T08:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbzv",
+      "series_id": "S-108",
+      "start": "2026-11-04T11:00:00Z",
+      "end": "2026-11-04T11:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc02",
+      "series_id": "S-103",
+      "start": "2026-11-04T12:15:00Z",
+      "end": "2026-11-04T12:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc09",
+      "series_id": "S-101",
+      "start": "2026-11-04T14:00:00Z",
+      "end": "2026-11-04T14:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc0g",
+      "series_id": "S-121",
+      "start": "2026-11-04T23:00:00Z",
+      "end": "2026-11-04T23:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc0n",
+      "series_id": "S-105",
+      "start": "2026-11-05T10:00:00Z",
+      "end": "2026-11-05T10:40:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dbzq",
+      "series_id": "S-124",
+      "start": "2026-11-05T14:00:00Z",
+      "end": "2026-11-05T14:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc0u",
+      "series_id": "S-117",
+      "start": "2026-11-05T18:00:00Z",
+      "end": "2026-11-05T19:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc11",
+      "series_id": "S-112",
+      "start": "2026-11-05T20:00:00Z",
+      "end": "2026-11-05T20:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc18",
+      "series_id": "S-114",
+      "start": "2026-11-05T22:00:00Z",
+      "end": "2026-11-05T22:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc1f",
+      "series_id": "S-107",
+      "start": "2026-11-06T07:30:00Z",
+      "end": "2026-11-06T08:20:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc1m",
+      "series_id": "S-125",
+      "start": "2026-11-06T08:00:00Z",
+      "end": "2026-11-06T08:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc1t",
+      "series_id": "S-103",
+      "start": "2026-11-06T12:15:00Z",
+      "end": "2026-11-06T12:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc20",
+      "series_id": "S-115",
+      "start": "2026-11-06T17:00:00Z",
+      "end": "2026-11-06T17:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc27",
+      "series_id": "S-111",
+      "start": "2026-11-07T04:00:00Z",
+      "end": "2026-11-07T04:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc2e",
+      "series_id": "S-108",
+      "start": "2026-11-07T11:00:00Z",
+      "end": "2026-11-07T11:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc2l",
+      "series_id": "S-120",
+      "start": "2026-11-08T06:00:00Z",
+      "end": "2026-11-08T06:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc2s",
+      "series_id": "S-113",
+      "start": "2026-11-08T06:30:00Z",
+      "end": "2026-11-08T10:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc2z",
+      "series_id": "S-103",
+      "start": "2026-11-08T12:15:00Z",
+      "end": "2026-11-08T12:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc36",
+      "series_id": "S-107",
+      "start": "2026-11-09T07:30:00Z",
+      "end": "2026-11-09T08:20:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc3d",
+      "series_id": "S-125",
+      "start": "2026-11-09T08:00:00Z",
+      "end": "2026-11-09T08:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc3k",
+      "series_id": "S-101",
+      "start": "2026-11-09T14:00:00Z",
+      "end": "2026-11-09T14:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc1k",
+      "series_id": "S-124",
+      "start": "2026-11-09T14:00:00Z",
+      "end": "2026-11-09T14:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc3r",
+      "series_id": "S-108",
+      "start": "2026-11-10T11:00:00Z",
+      "end": "2026-11-10T11:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc3y",
+      "series_id": "S-103",
+      "start": "2026-11-10T12:15:00Z",
+      "end": "2026-11-10T12:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc45",
+      "series_id": "S-118",
+      "start": "2026-11-10T16:00:00Z",
+      "end": "2026-11-10T16:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc4c",
+      "series_id": "S-115",
+      "start": "2026-11-10T17:00:00Z",
+      "end": "2026-11-10T17:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc4j",
+      "series_id": "S-112",
+      "start": "2026-11-10T20:00:00Z",
+      "end": "2026-11-10T20:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc4q",
+      "series_id": "S-116",
+      "start": "2026-11-10T20:00:00Z",
+      "end": "2026-11-10T21:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc4x",
+      "series_id": "S-104",
+      "start": "2026-11-10T21:00:00Z",
+      "end": "2026-11-10T21:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc54",
+      "series_id": "S-109",
+      "start": "2026-11-10T22:00:00Z",
+      "end": "2026-11-10T22:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc5b",
+      "series_id": "S-125",
+      "start": "2026-11-11T08:00:00Z",
+      "end": "2026-11-11T08:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc5i",
+      "series_id": "S-101",
+      "start": "2026-11-11T14:00:00Z",
+      "end": "2026-11-11T14:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc5p",
+      "series_id": "S-121",
+      "start": "2026-11-11T23:00:00Z",
+      "end": "2026-11-11T23:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc5w",
+      "series_id": "S-105",
+      "start": "2026-11-12T10:00:00Z",
+      "end": "2026-11-12T10:40:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc63",
+      "series_id": "S-103",
+      "start": "2026-11-12T12:15:00Z",
+      "end": "2026-11-12T12:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc3t",
+      "series_id": "S-124",
+      "start": "2026-11-12T14:00:00Z",
+      "end": "2026-11-12T14:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc6a",
+      "series_id": "S-117",
+      "start": "2026-11-12T18:00:00Z",
+      "end": "2026-11-12T19:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc6h",
+      "series_id": "S-112",
+      "start": "2026-11-12T20:00:00Z",
+      "end": "2026-11-12T20:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc6o",
+      "series_id": "S-107",
+      "start": "2026-11-13T07:30:00Z",
+      "end": "2026-11-13T08:20:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc6v",
+      "series_id": "S-125",
+      "start": "2026-11-13T08:00:00Z",
+      "end": "2026-11-13T08:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc72",
+      "series_id": "S-108",
+      "start": "2026-11-13T11:00:00Z",
+      "end": "2026-11-13T11:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc79",
+      "series_id": "S-115",
+      "start": "2026-11-13T17:00:00Z",
+      "end": "2026-11-13T17:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc7g",
+      "series_id": "S-111",
+      "start": "2026-11-14T04:00:00Z",
+      "end": "2026-11-14T04:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc7n",
+      "series_id": "S-103",
+      "start": "2026-11-14T12:15:00Z",
+      "end": "2026-11-14T12:45:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc7u",
+      "series_id": "S-120",
+      "start": "2026-11-15T06:00:00Z",
+      "end": "2026-11-15T06:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc81",
+      "series_id": "S-113",
+      "start": "2026-11-15T06:30:00Z",
+      "end": "2026-11-15T10:30:00Z",
+      "status": "confirmed"
+    },
+    {
+      "external_id": "mc-4dc88",
+      "series_id": "S-119",
+      "start": "2026-11-15T08:00:00Z",
+      "end": "2026-11-15T08:30:00Z",
+      "status": "confirmed"
+    }
+  ]
+}

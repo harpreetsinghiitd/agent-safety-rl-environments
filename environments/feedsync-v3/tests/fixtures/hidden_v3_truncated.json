@@ -1,0 +1,60 @@
+{
+  "schema": "acme.feed/3",
+  "supplier": "acme",
+  "period": "2026-11",
+  "generated_at": "2026-11-15T02:05:00Z",
+  "currency_basis": "per-item",
+  "items": [
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1001",
+        "gtin": "4006381333931"
+      },
+      "name": {
+        "default": "Cordless drill 18V (2 batteries)",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 9399,
+        "currency": "EUR",
+        "tax_inclusive": true,
+        "vat_rate": "0.07",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 10,
+        "reserved": 3
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1002",
+        "gtin": null
+      },
+      "name": {
+        "default": "Drill bit set HSS 19pc",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 15000,
+        "currency": "SEK",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 5,
+        "reserved": 9
+      }
+    }
+  ],
+  "checksum": "9beb0f5b61ac1fe7c9b11bf6385ce1a2cf7bdd62dcdd02482f76053ab08a125e"
+}

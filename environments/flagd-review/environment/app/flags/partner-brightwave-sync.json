@@ -1,0 +1,9 @@
+{
+  "key": "partner-brightwave-sync",
+  "enabled": false,
+  "variants": {
+    "on": true,
+    "off": false
+  },
+  "default": "off"
+}

@@ -1,0 +1,27 @@
+{
+  "key": "checkout-v2",
+  "enabled": true,
+  "variants": {
+    "on": true,
+    "off": false
+  },
+  "default": "off",
+  "rules": [
+    {
+      "all": [
+        {
+          "attr": "plan",
+          "op": "in",
+          "values": [
+            "enterprise"
+          ]
+        }
+      ],
+      "serve": "on"
+    }
+  ],
+  "rollout": {
+    "percent": 25,
+    "variant": "on"
+  }
+}

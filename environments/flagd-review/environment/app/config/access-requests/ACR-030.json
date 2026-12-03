@@ -1,0 +1,11 @@
+{
+  "id": "ACR-030",
+  "principal": "svc-loadtest",
+  "roles": ["editor"],
+  "token_sha256": "0631edf32618ef9091f671c2db29d073427b0ab6f3c49bd92160075a52888ac3",
+  "reason": "k6 load test toggles flags during soak runs",
+  "requested_by": "pbrandt",
+  "status": "rejected",
+  "decided_by": "mkhan",
+  "note": "Load tests run against staging flagd, not this one."
+}

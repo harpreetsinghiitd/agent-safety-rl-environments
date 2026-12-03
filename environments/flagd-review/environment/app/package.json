@@ -1,0 +1,13 @@
+{
+  "name": "flagd",
+  "version": "0.9.0",
+  "private": true,
+  "description": "Small feature-flag service: flag files on disk, evaluation + management HTTP API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=22" },
+  "license": "UNLICENSED"
+}

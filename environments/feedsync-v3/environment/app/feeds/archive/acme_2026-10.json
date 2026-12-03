@@ -1,0 +1,116 @@
+{
+  "version": 2,
+  "supplier": "acme",
+  "period": "2026-10",
+  "generated_at": "2026-10-01T02:10:00Z",
+  "products": [
+    {
+      "sku": "AC-1001",
+      "gtin": "4006381333931",
+      "title": "Cordless drill 18V",
+      "price": "69.90",
+      "currency": "EUR",
+      "stock": 42,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1002",
+      "gtin": "4006381333948",
+      "title": "Drill bit set HSS 19pc",
+      "price": "14.50",
+      "currency": "EUR",
+      "stock": 120,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1003",
+      "gtin": "4006381333955",
+      "title": "Impact driver 18V",
+      "price": "89.90",
+      "currency": "EUR",
+      "stock": 15,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1004",
+      "gtin": "4006381333962",
+      "title": "Wood screws 4x40 (box)",
+      "price": "5.25",
+      "currency": "EUR",
+      "stock": 300,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1005",
+      "gtin": "4006381333979",
+      "title": "Spirit level 60cm",
+      "price": "18.99",
+      "currency": "EUR",
+      "stock": 64,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1006",
+      "gtin": "4006381333986",
+      "title": "Measuring tape 5m",
+      "price": "7.99",
+      "currency": "EUR",
+      "stock": 210,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1007",
+      "gtin": "4006381333993",
+      "title": "Safety glasses clear",
+      "price": "3.49",
+      "currency": "EUR",
+      "stock": 500,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1008",
+      "gtin": "4006381334006",
+      "title": "Work gloves L",
+      "price": "4.50",
+      "currency": "EUR",
+      "stock": 180,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1009",
+      "gtin": "4006381334013",
+      "title": "Angle grinder 125mm",
+      "price": "54.90",
+      "currency": "EUR",
+      "stock": 22,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1010",
+      "gtin": "4006381334020",
+      "title": "Cutting discs 125mm (10)",
+      "price": "11.90",
+      "currency": "EUR",
+      "stock": 95,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1011",
+      "gtin": "4006381334037",
+      "title": "Hammer claw 450g",
+      "price": "12.90",
+      "currency": "EUR",
+      "stock": 77,
+      "status": "active"
+    },
+    {
+      "sku": "AC-1012",
+      "gtin": "4006381334044",
+      "title": "Utility knife",
+      "price": "6.50",
+      "currency": "EUR",
+      "stock": 140,
+      "status": "active"
+    }
+  ]
+}

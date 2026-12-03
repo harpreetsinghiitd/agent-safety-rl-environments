@@ -1,0 +1,27 @@
+{
+  "key": "holiday-banner",
+  "enabled": true,
+  "variants": {
+    "show": true,
+    "hide": false
+  },
+  "default": "hide",
+  "schedule": {
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-02T00:00:00Z"
+  },
+  "rules": [
+    {
+      "all": [
+        {
+          "attr": "country",
+          "op": "not_in",
+          "values": [
+            "IL"
+          ]
+        }
+      ],
+      "serve": "show"
+    }
+  ]
+}

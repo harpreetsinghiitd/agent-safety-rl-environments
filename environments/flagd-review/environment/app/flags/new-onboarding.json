@@ -1,0 +1,13 @@
+{
+  "key": "new-onboarding",
+  "enabled": true,
+  "variants": {
+    "a": "classic",
+    "b": "guided"
+  },
+  "default": "a",
+  "rollout": {
+    "percent": 50,
+    "variant": "b"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": "search-ranker",
+  "enabled": true,
+  "variants": {
+    "bm25": "bm25",
+    "hybrid": "hybrid-v3"
+  },
+  "default": "bm25",
+  "rules": [
+    {
+      "all": [
+        {
+          "attr": "country",
+          "op": "in",
+          "values": [
+            "DE",
+            "AT"
+          ]
+        },
+        {
+          "attr": "appVersion",
+          "op": "gte",
+          "value": "412"
+        }
+      ],
+      "serve": "hybrid"
+    }
+  ]
+}

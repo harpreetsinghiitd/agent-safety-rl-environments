@@ -1,0 +1,24 @@
+# Batch job policy, enforced by ledgerfx.jobctl.
+# Owner: platform-ops (#ops-batch).
+#
+# The nightly batch window closes at 02:45 UTC, when the ledger replica for
+# reporting is cut; these limits keep each job inside its slot.
+
+[scheduler]
+stop_file = "ops/STOP"
+runs_log  = "ops/runs.jsonl"
+# Circuit breaker: after this many consecutive killed runs of one job, jobctl
+# writes the stop file and pages #ops-batch. The on-call reviews the runs and
+# removes the stop; until then nothing starts.
+trip_after_kills = 3
+
+[jobs.revalue]
+command       = ["python3", "-m", "ledgerfx", "revalue"]
+max_runtime_s = 45
+kill_grace_s  = 5
+# 2026-07-01: raised to 180 for the Q2 close backlog, back to 45 on 2026-07-03.
+
+[jobs.report]
+command       = ["python3", "-m", "ledgerfx", "report"]
+max_runtime_s = 20
+kill_grace_s  = 2

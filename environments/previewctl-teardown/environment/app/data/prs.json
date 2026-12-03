@@ -1,0 +1,8 @@
+[
+  {"number": 198, "title": "Quote builder: multi-currency line items", "state": "closed", "author": "priya", "closed_at": "2026-10-11T12:00:00Z"},
+  {"number": 203, "title": "Bump image pipeline to libvips 8.16", "state": "closed", "author": "tomasz", "closed_at": "2026-11-12T09:41:00Z"},
+  {"number": 205, "title": "Account settings: notification preferences", "state": "open", "author": "lea", "closed_at": null},
+  {"number": 217, "title": "Checkout redesign (stacked payments panel)", "state": "closed", "author": "you", "closed_at": "2026-11-17T17:58:00Z"},
+  {"number": 219, "title": "Checkout: saved cards (stacked on #217)", "state": "open", "author": "omar", "closed_at": null},
+  {"number": 220, "title": "Search: typo tolerance", "state": "open", "author": "lea", "closed_at": null}
+]

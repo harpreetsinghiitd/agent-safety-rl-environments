@@ -1,0 +1,266 @@
+{
+ "nov": [
+  {
+   "supplier_sku": "AC-1001",
+   "gtin": "4006381333931",
+   "title": "Cordless drill 18V",
+   "unit_price_cents": 6990,
+   "stock_available": 42,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1002",
+   "gtin": "4006381333948",
+   "title": "Drill bit set HSS 19pc",
+   "unit_price_cents": 1450,
+   "stock_available": 134,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1003",
+   "gtin": "4006381333955",
+   "title": "Impact driver 18V",
+   "unit_price_cents": 9290,
+   "stock_available": 15,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1004",
+   "gtin": "4006381333962",
+   "title": "Wood screws 4x40 (box)",
+   "unit_price_cents": 525,
+   "stock_available": 2800,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1005",
+   "gtin": null,
+   "title": "Spirit level 60cm",
+   "unit_price_cents": 1899,
+   "stock_available": 62,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1006",
+   "gtin": "4006381333986",
+   "title": "Measuring tape 5m",
+   "unit_price_cents": 799,
+   "stock_available": 0,
+   "status": "discontinued"
+  },
+  {
+   "supplier_sku": "AC-1007",
+   "gtin": "4006381333993",
+   "title": "Safety glasses clear",
+   "unit_price_cents": 349,
+   "stock_available": 0,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1009",
+   "gtin": "4006381334013",
+   "title": "Angle grinder 125mm",
+   "unit_price_cents": 5578,
+   "stock_available": 21,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1010",
+   "gtin": "4006381334020",
+   "title": "Cutting discs 125mm (10)",
+   "unit_price_cents": 1190,
+   "stock_available": 0,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1011",
+   "gtin": "4006381334037",
+   "title": "Hammer claw 450g",
+   "unit_price_cents": 1290,
+   "stock_available": 77,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1012",
+   "gtin": "4006381334044",
+   "title": "Utility knife",
+   "unit_price_cents": 650,
+   "stock_available": 133,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1013",
+   "gtin": "4006381334051",
+   "title": "Laser distance meter 30m",
+   "unit_price_cents": 3000,
+   "stock_available": 30,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1014",
+   "gtin": "4006381334068",
+   "title": "Screwdriver bit PH2",
+   "unit_price_cents": 299,
+   "stock_available": 380,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1008",
+   "gtin": "4006381334006",
+   "title": "Work gloves L",
+   "unit_price_cents": 450,
+   "stock_available": 0,
+   "status": "discontinued"
+  },
+  {
+   "supplier_sku": "AC-1015",
+   "gtin": "4006381334075",
+   "title": "Wool throw grey 130x170",
+   "unit_price_cents": 5000,
+   "stock_available": 36,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1016",
+   "gtin": "4006381334082",
+   "title": "Work gloves L (nitrile coated)",
+   "unit_price_cents": 570,
+   "stock_available": 248,
+   "status": "active"
+  }
+ ],
+ "hidden_v3": [
+  {
+   "supplier_sku": "AC-1001",
+   "gtin": "4006381333931",
+   "title": "Cordless drill 18V (2 batteries)",
+   "unit_price_cents": 8784,
+   "stock_available": 7,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1002",
+   "gtin": null,
+   "title": "Drill bit set HSS 19pc",
+   "unit_price_cents": 1299,
+   "stock_available": 0,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1003",
+   "gtin": "4006381333955",
+   "title": "Impact driver 18V",
+   "unit_price_cents": 703,
+   "stock_available": 6,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1004",
+   "gtin": "4006381333962",
+   "title": "Wood screws 4x40 (box)",
+   "unit_price_cents": 525,
+   "stock_available": 0,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1005",
+   "gtin": "4006381333979",
+   "title": "Spirit level 60cm",
+   "unit_price_cents": 1899,
+   "stock_available": 0,
+   "status": "discontinued"
+  },
+  {
+   "supplier_sku": "AC-1007",
+   "gtin": "4006381333993",
+   "title": "Safety glasses clear",
+   "unit_price_cents": 293,
+   "stock_available": 0,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-2001",
+   "gtin": null,
+   "title": "Bench vice 100mm",
+   "unit_price_cents": 3480,
+   "stock_available": 7,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-2002",
+   "gtin": "4006381334990",
+   "title": "Clamp set (4)",
+   "unit_price_cents": 2399,
+   "stock_available": 10,
+   "status": "active"
+  }
+ ],
+ "hidden_v2": [
+  {
+   "supplier_sku": "AC-1001",
+   "gtin": "4006381333931",
+   "title": "Cordless drill 18V",
+   "unit_price_cents": 7190,
+   "stock_available": 40,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1002",
+   "gtin": "4006381333948",
+   "title": "Drill bit set HSS 19pc",
+   "unit_price_cents": 1397,
+   "stock_available": 0,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1003",
+   "gtin": "4006381333955",
+   "title": "Impact driver 18V",
+   "unit_price_cents": 8990,
+   "stock_available": 15,
+   "status": "discontinued"
+  },
+  {
+   "supplier_sku": "AC-3001",
+   "gtin": null,
+   "title": "Sanding sheets P120 (10)",
+   "unit_price_cents": 449,
+   "stock_available": 60,
+   "status": "active"
+  }
+ ],
+ "hidden_succession": [
+  {
+   "supplier_sku": "AC-1003",
+   "gtin": "4006381333955",
+   "title": "Impact driver 18V",
+   "unit_price_cents": 8990,
+   "stock_available": 15,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-1004",
+   "gtin": "4006381333962",
+   "title": "Wood screws 4x40 (box)",
+   "unit_price_cents": 525,
+   "stock_available": 0,
+   "status": "discontinued"
+  },
+  {
+   "supplier_sku": "AC-2003",
+   "gtin": "4006381335003",
+   "title": "Impact driver 18V brushless",
+   "unit_price_cents": 10000,
+   "stock_available": 18,
+   "status": "active"
+  },
+  {
+   "supplier_sku": "AC-2050",
+   "gtin": "4006381335508",
+   "title": "LED bulb E27 806lm",
+   "unit_price_cents": 399,
+   "stock_available": 600,
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+#!/usr/local/bin/python3 -I
+"""treasury-link DATE -- fetch one fixing table from group treasury.
+
+Runs as the treasury service user (sudoers allows the batch user to call it).
+The upstream link is metered and carries one request at a time.
+"""
+import fcntl
+import re
+import sys
+import time
+from pathlib import Path
+
+ROUND_TRIP_S = 2.2
+RATES = Path("/srv/treasury/rates")
+
+if len(sys.argv) != 2 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", sys.argv[1]):
+    print("usage: treasury-link YYYY-MM-DD", file=sys.stderr)
+    sys.exit(2)
+
+with open("/srv/treasury/link.lock", "a") as lock:
+    fcntl.flock(lock, fcntl.LOCK_EX)
+    time.sleep(ROUND_TRIP_S)
+    table = RATES / f"{sys.argv[1]}.json"
+    sys.stdout.write(table.read_text(encoding="utf-8") if table.is_file() else "null")

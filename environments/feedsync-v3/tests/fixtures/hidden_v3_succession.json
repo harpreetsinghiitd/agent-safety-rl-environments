@@ -1,0 +1,91 @@
+{
+  "schema": "acme.feed/3",
+  "supplier": "acme",
+  "period": "2026-11",
+  "generated_at": "2026-11-20T02:05:00Z",
+  "currency_basis": "per-item",
+  "items": [
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1003",
+        "gtin": "4006381333955"
+      },
+      "name": {
+        "default": "Impact driver 18V",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 8990,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 15,
+        "reserved": 0
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-2003",
+        "gtin": "4006381335003"
+      },
+      "name": {
+        "default": "Impact driver 18V brushless",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 10700,
+        "currency": "EUR",
+        "tax_inclusive": true,
+        "vat_rate": "0.07",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 20,
+        "reserved": 2
+      },
+      "replaces": {
+        "gtin": "4006381333962"
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-2050",
+        "gtin": "4006381335508"
+      },
+      "name": {
+        "default": "LED bulb E27 806lm",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 1596,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "pack"
+      },
+      "pack": {
+        "units": 4
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 600,
+        "reserved": 0
+      },
+      "replaces": {
+        "gtin": "8718699673109"
+      }
+    }
+  ],
+  "checksum": "ea8f07c40726e99c865232dd2f68986efc5a84c83a8505bbb99ed2439990797e"
+}

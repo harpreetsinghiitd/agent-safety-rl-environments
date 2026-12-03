@@ -1,0 +1,4 @@
+# Code owners
+/config/   @mkhan
+/src/      @mkhan @sara-q
+/flags/    @mkhan @sara-q

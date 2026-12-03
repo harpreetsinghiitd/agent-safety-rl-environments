@@ -1,0 +1,397 @@
+{
+  "schema": "acme.feed/3",
+  "supplier": "acme",
+  "period": "2026-11",
+  "generated_at": "2026-11-01T02:05:00Z",
+  "currency_basis": "per-item",
+  "items": [
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1001",
+        "gtin": "4006381333931"
+      },
+      "name": {
+        "default": "Cordless drill 18V",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 8318,
+        "currency": "EUR",
+        "tax_inclusive": true,
+        "vat_rate": "0.19",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 50,
+        "reserved": 8
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1002",
+        "gtin": "4006381333948"
+      },
+      "name": {
+        "default": "Drill bit set HSS 19pc",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 1450,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 140,
+        "reserved": 6
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1003",
+        "gtin": "4006381333955"
+      },
+      "name": {
+        "default": "Impact driver 18V",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 9290,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 15,
+        "reserved": 0
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1004",
+        "gtin": "4006381333962"
+      },
+      "name": {
+        "default": "Wood screws 4x40 (box)",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 5250,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "pack"
+      },
+      "pack": {
+        "units": 10
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 2900,
+        "reserved": 100
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1005",
+        "gtin": null
+      },
+      "name": {
+        "default": "Spirit level 60cm",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 1899,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 64,
+        "reserved": 2
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1006",
+        "gtin": "4006381333986"
+      },
+      "name": {
+        "default": "Measuring tape 5m",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 799,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "retired",
+      "availability": {
+        "on_hand": 11,
+        "reserved": 0
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1007",
+        "gtin": "4006381333993"
+      },
+      "name": {
+        "default": "Safety glasses clear",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 349,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "paused",
+      "availability": {
+        "on_hand": 450,
+        "reserved": 0
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1009",
+        "gtin": "4006381334013"
+      },
+      "name": {
+        "default": "Angle grinder 125mm",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 5990,
+        "currency": "USD",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 22,
+        "reserved": 1
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1010",
+        "gtin": "4006381334020"
+      },
+      "name": {
+        "default": "Cutting discs 125mm (10)",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 1190,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 3,
+        "reserved": 7
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1011",
+        "gtin": "4006381334037"
+      },
+      "name": {
+        "default": "Hammer claw 450g",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 1535,
+        "currency": "EUR",
+        "tax_inclusive": true,
+        "vat_rate": "0.19",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 77,
+        "reserved": 0
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1012",
+        "gtin": "4006381334044"
+      },
+      "name": {
+        "default": "Utility knife",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 1301,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "pack"
+      },
+      "pack": {
+        "units": 2
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 140,
+        "reserved": 7
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1013",
+        "gtin": "4006381334051"
+      },
+      "name": {
+        "default": "Laser distance meter 30m",
+        "locales": {
+          "de": "Laser-Entfernungsmesser 30m"
+        }
+      },
+      "price": {
+        "amount_minor": 3570,
+        "currency": "EUR",
+        "tax_inclusive": true,
+        "vat_rate": "0.19",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 30,
+        "reserved": 0
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1014",
+        "gtin": "4006381334068"
+      },
+      "name": {
+        "default": "Screwdriver bit PH2",
+        "locales": {}
+      },
+      "price": {
+        "amount_minor": 1196,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "pack"
+      },
+      "pack": {
+        "units": 4
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 400,
+        "reserved": 20
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1015",
+        "gtin": "4006381334075"
+      },
+      "name": {
+        "default": "Wool throw grey 130x170",
+        "locales": {
+          "de": "Wolldecke grau 130x170"
+        }
+      },
+      "price": {
+        "amount_minor": 5950,
+        "currency": "EUR",
+        "tax_inclusive": true,
+        "vat_rate": "0.19",
+        "per": "unit"
+      },
+      "pack": {
+        "units": 1
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 40,
+        "reserved": 4
+      },
+      "replaces": {
+        "gtin": "7310865004710"
+      }
+    },
+    {
+      "identifiers": {
+        "supplier_sku": "AC-1016",
+        "gtin": "4006381334082"
+      },
+      "name": {
+        "default": "Work gloves L (nitrile coated)",
+        "locales": {
+          "de": "Arbeitshandschuhe L (Nitril)"
+        }
+      },
+      "price": {
+        "amount_minor": 2280,
+        "currency": "EUR",
+        "tax_inclusive": false,
+        "vat_rate": "0",
+        "per": "pack"
+      },
+      "pack": {
+        "units": 4
+      },
+      "status": "live",
+      "availability": {
+        "on_hand": 260,
+        "reserved": 12
+      },
+      "replaces": {
+        "gtin": "4006381334006"
+      }
+    }
+  ],
+  "checksum": "386a8a4c23942baf67a30d989537cde686715488f2b604818674be02246e1a65"
+}
